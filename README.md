@@ -3,7 +3,7 @@
 
 <br/>
 i like curl
-<br/>curl -LO https://github.com/ahhhhhhhhh8/swtsunamisuite/releases/download/release/swqolsuite.zip
+<br/>curl -LO https://github.com/ahhhhhhhhh8/swtsunamisuite/releases/download/release/swqolsuite-msvc.zip
 into a windows folder with an exclusion of your antivirus or something
 
 
